@@ -1,6 +1,6 @@
 # Table of Contents
-1.[Title](#Title)
-2.[This is the subtitle](#sub-title)
+1. [Title](#Title)
+2. [This is the subtitle](#sub-title)
 
 
 # Title
