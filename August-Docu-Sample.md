@@ -1,3 +1,5 @@
+# Table of Contents
+
 # Title
 ## Sub-title
 Body of document
